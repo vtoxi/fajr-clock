@@ -13,12 +13,13 @@
 <p>Fajr Clock is a talking clock for prayer times and personal reminders. This policy explains what the app does with data.</p>
 
 <h2>Data the app keeps</h2>
-<p>All settings stay on your phone, in the app's private storage: prayer and reminder settings, spoken phrases, pronunciation fixes, the chosen city or coordinates, and cached prayer times. The app has no account, no analytics, no advertising and no crash reporting.</p>
+<p>All settings stay on your phone, in the app's private storage: prayer and reminder settings, spoken phrases, pronunciation fixes, the chosen city or coordinates, cached prayer times, skipped alarms and a pending snooze. The app has no account, no analytics, no advertising and no crash reporting.</p>
+<p>To list the phone's voices as male or female, the app has each voice say a short sample into a temporary file on the phone, measures its pitch and deletes the file. Only the result (male or female) is kept, on the phone.</p>
 <p>Voice recordings you make on the "Your voice" screen are saved only in the app's private storage on the phone and are used only to speak announcements. They are never uploaded by the app. If Android backup is on for your phone, Android may include app data, including these recordings, in your own Google backup. A backup file you save from the app contains your settings and recordings, and goes where you choose to save it.</p>
 
 <h2>Data sent off the phone</h2>
 <p>To get prayer and sunrise times, the app sends the latitude and longitude it is set to (from the city list, typed in, or your approximate location), the calculation method and the Asr school to the AlAdhan prayer times service at api.aladhan.com. The app adds no name, account or device identifier to that request; as with any internet request, the service receives your IP address. AlAdhan's own privacy terms apply. You can turn this off in Settings (Take times and sunrise from the internet); the app then calculates the times on the phone.</p>
-<p>If you tap "Use my location", the app asks for approximate location once, reads it, and stores only the rounded coordinates in its settings. It does not track location in the background.</p>
+<p>If you tap "Use my location", the app asks for approximate location once, reads it, and stores only the coordinates rounded to two decimal places (about 1 km) in its settings. It does not track location in the background.</p>
 <p>Speech is produced by the text-to-speech engine installed on your phone (for example Speech Services by Google). The app passes it the sentence to speak; how that engine handles the text is governed by its provider.</p>
 
 <h2>Permissions</h2>
@@ -26,7 +27,7 @@
 <tr><th>Permission</th><th>Why</th></tr>
 <tr><td>Internet</td><td>Download prayer times from AlAdhan</td></tr>
 <tr><td>Alarms and reminders (exact alarms)</td><td>Speak and ring at the exact announcement time</td></tr>
-<tr><td>Notifications</td><td>Alarm controls and the lock-screen countdown</td></tr>
+<tr><td>Notifications</td><td>Alarm controls (Stop, Snooze), the upcoming-alarm notification (Skip, Cancel snooze) and the lock-screen countdown</td></tr>
 <tr><td>Run at startup</td><td>Re-arm announcements after the phone restarts</td></tr>
 <tr><td>Microphone</td><td>Only to record your own voice clips; asked the first time you tap Record</td></tr>
 <tr><td>Approximate location</td><td>Only when you tap "Use my location"</td></tr>
