@@ -9,18 +9,27 @@
 <body>
 <nav><a href="./">Fajr Clock</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></nav>
 <h1>Fajr Clock privacy policy</h1>
-<p>Last updated: 1 December 2026</p>
+<p>Last updated: 3 December 2026</p>
 <p>Fajr Clock is a talking clock for prayer times and personal reminders. This policy explains what the app does with data.</p>
 
 <h2>Data the app keeps</h2>
-<p>All settings stay on your phone, in the app's private storage: prayer and reminder settings, spoken phrases, pronunciation fixes, the chosen city or coordinates, cached prayer times, skipped alarms, a pending snooze and the chosen alarm tones. The app has no account, no analytics, no advertising and no crash reporting.</p>
+<p>All settings stay on your phone, in the app's private storage: prayer and reminder settings, whether you chose "I am a man" or "I am a woman" (used only to choose at-home or masjid defaults and the wording of a sentence), a pause of prayer announcements, spoken phrases, pronunciation fixes, the chosen city or coordinates, the phone's time zone when the location was set (to notice travel), cached prayer times, skipped alarms, a pending snooze and the chosen alarm tones. The app has no account and no advertising. From version 1.2 it can send anonymous usage statistics and crash reports, which you can turn off (see below).</p>
+<p>If Backup is on in your phone's settings, Android itself copies the app's settings and recordings to your Google account (encrypted on Android 9 and newer) and restores them when you reinstall or move to a new phone. This is Android's backup between your phone and your account; the developer cannot see it. You can turn it off in the phone's backup settings.</p>
 <p>To list the phone's voices as male or female, the app has each voice say a short sample into a temporary file on the phone, measures its pitch and deletes the file. Only the result (male or female) is kept, on the phone.</p>
 <p>Voice recordings you make on the "Your voice" screen are saved only in the app's private storage on the phone and are used only to speak announcements. They are never uploaded by the app. If Android backup is on for your phone, Android may include app data, including these recordings, in your own Google backup. A backup file you save from the app contains your settings and recordings, and goes where you choose to save it.</p>
 
 <h2>Data sent off the phone</h2>
 <p>To get prayer and sunrise times, the app sends the latitude and longitude it is set to (from the city list, typed in, or your approximate location), the calculation method and the Asr school to the AlAdhan prayer times service at api.aladhan.com. The app adds no name, account or device identifier to that request; as with any internet request, the service receives your IP address. AlAdhan's own privacy terms apply. You can turn this off in Settings (Take times and sunrise from the internet); the app then calculates the times on the phone.</p>
 <p>If you tap "Use my location", the app asks for approximate location once, reads it, and stores only the coordinates rounded to two decimal places (about 1 km) in its settings. It does not track location in the background.</p>
+<p>The Qibla compass reads the phone's compass and motion sensors only while the Clock tab or the Qibla screen is open. The direction is worked out on the phone from the location in the settings; sensor readings are not stored or sent.</p>
+<p>Feedback: if you tap WhatsApp or Email under Settings &gt; About &gt; Feedback, the app opens that app with the developer's number or address and the app version filled in. Nothing is sent unless you send the message yourself; what you send is then received by the developer.</p>
 <p>Speech is produced by the text-to-speech engine installed on your phone (for example Speech Services by Google). The app passes it the sentence to speak; how that engine handles the text is governed by its provider.</p>
+
+<h2>Usage statistics and crash reports (from version 1.2)</h2>
+<p>To learn how many people use the app, in which countries, at what times and which features they use, and to fix crashes, the app uses Google Firebase Analytics and Firebase Crashlytics. This is on by default; turn it off in Settings &gt; About (Share anonymous usage statistics and crash reports). When it is off, nothing is sent to Firebase.</p>
+<p>What is sent: names of events with short fixed values, for example that an announcement for Fajr was spoken at home or at the masjid, that Stop or Snooze was pressed, which screen was opened; the app's voice language, text language, theme and calculation method; crash reports with the technical details of the error. Firebase adds an app instance identifier (random, not linked to your name or Google account), the phone model, Android version, app version, language, and an approximate location (country, region or city) that Google derives from the IP address, and the time of each event.</p>
+<p>What is never sent: your location coordinates or city setting, reminder names or any text you type, recordings, your choice of "I am a man / a woman", contacts or files. The app does not use the advertising ID and turns off ad personalisation signals.</p>
+<p>Google processes this data for the developer under Google's terms (<a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>). Analytics data is kept for up to 14 months and crash reports for 90 days.</p>
 
 <h2>Permissions</h2>
 <table>
@@ -31,7 +40,8 @@
 <tr><td>Run at startup</td><td>Re-arm announcements after the phone restarts</td></tr>
 <tr><td>Microphone</td><td>Only to record your own voice clips; asked the first time you tap Record</td></tr>
 <tr><td>Approximate location</td><td>Only when you tap "Use my location"</td></tr>
-<tr><td>Full-screen alarm, vibration</td><td>Show Stop and Snooze over the lock screen while the alarm rings</td></tr>
+<tr><td>Full-screen alarm, vibration</td><td>Show Stop and Snooze over the lock screen while the alarm rings; one short buzz when the Qibla compass points to the Qibla</td></tr>
+<tr><td>Foreground service</td><td>Keep a ringing alarm going until you press Stop or Snooze</td></tr>
 </table>
 
 <h2>Deleting your data</h2>
